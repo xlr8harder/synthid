@@ -1,8 +1,21 @@
 # Release status
 
-This is the review boundary for the initial SynthID release. The code license
-is MIT and the experiment-only watermark keys are intentionally disclosed for
-reproduction; publication to remote repositories remains a separate action.
+This records the publication boundary for the initial SynthID release. The
+code license is MIT and the experiment-only watermark keys are intentionally
+disclosed for reproduction.
+
+## Published repositories
+
+- Canonical project home: <https://github.com/xlr8harder/synthid>
+- Dataset: <https://huggingface.co/datasets/xlr8harder/synthid-qwen3-4b-instruct-2507-wildchat>,
+  release tag `v1.0`, initial content commit
+  `5dc8f92ae083944e3b4670a82dad4d8eeb2c035b`
+- Detectors: <https://huggingface.co/xlr8harder/synthid-qwen3-4b-instruct-2507-detectors>,
+  release tag `v1.0`, initial content commit
+  `b93ba2311dacf241097f819f12c7feff300dc776`
+
+Both Hugging Face cards link back to the canonical GitHub repository. GitHub
+links to the two immutable `v1.0` Hub tags.
 
 ## Review-ready artifacts
 
@@ -64,10 +77,13 @@ the corresponding unwatermarked-Qwen validation negative. The complete model
 card retains all same-key, wrong-key, unwatermarked, human-ELI5, and original-
 WildChat rows with their eligible counts.
 
-## Publication blockers
+## Publication status
 
-1. Create the three remote repositories and replace mutable cross-links with
-   immutable Git/Hub revisions.
+The initial code, dataset, and detector family are public. The local release
+audit verified 117 code files, all 120,000 dataset rows, and all six detector
+variants before publication; it found no private fields in the dataset or
+detector releases, and their two key commitments match the disclosed research
+keys in GitHub.
 
 The code and detector weights use MIT. The generated corpus remains ODC-BY-1.0
 because its prompts derive from the ODC-BY WildChat source. The release ships a

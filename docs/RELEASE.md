@@ -106,24 +106,18 @@ The frozen sampling table is not secret. It is generated directly by
 int64 values, and verified against SHA-256
 `cb6af87dfb8414177e71cbc9c2790a771a8018ce1925916b160ab1b8f327dbad`.
 
-## Current staging state
+## Published release
 
-- The primary dataset export is complete: 120,000/120,000 rows and zero
-  missing jobs at `exports/wildchat-qwen3-4b-three-arm-paper-sampling-v1/`.
+- The primary dataset export is published as
+  [`xlr8harder/synthid-qwen3-4b-instruct-2507-wildchat`](https://huggingface.co/datasets/xlr8harder/synthid-qwen3-4b-instruct-2507-wildchat/tree/v1.0):
+  120,000/120,000 rows and zero missing jobs.
 - Six paper-profile detector variants and the fixed 200-token, 1%-validation-
-  FPR transfer grid are staged at
-  `exports/synthid-qwen3-4b-instruct-2507-detectors-release-v2/`.
+  FPR transfer grid are published as
+  [`xlr8harder/synthid-qwen3-4b-instruct-2507-detectors`](https://huggingface.co/xlr8harder/synthid-qwen3-4b-instruct-2507-detectors/tree/v1.0).
 - Detector staging validates the dataset completion state, sampler fields,
   frozen table hash, and both key commitments before copying any model bundle.
 - Neither staged Hub artifact duplicates watermark key material. The two
   experiment-only keys are intentionally disclosed once in the code release.
-
-## Remaining publication gates
-
-1. Create the dataset and detector repositories, then pin their
-   immutable revisions in all three repositories.
-2. Replace mutable cross-repository links with immutable revisions after the
-   first publication commits exist.
 
 The pinned vLLM 0.18.1 container gate is complete. Its exact environment,
 artifact hashes, parity bounds, and real-engine Qwen smoke are recorded in

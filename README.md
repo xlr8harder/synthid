@@ -16,6 +16,11 @@ harness, not a production watermarking system.
 | Trained detectors | [`xlr8harder/synthid-qwen3-4b-instruct-2507-detectors`](https://huggingface.co/xlr8harder/synthid-qwen3-4b-instruct-2507-detectors) | Six independently loadable detector bundles and their evaluation grid |
 | Source prompts | [`xlr8harder/wildchat-filtered-rated-prompts`](https://huggingface.co/datasets/xlr8harder/wildchat-filtered-rated-prompts) | Cleaned and deduplicated WildChat prompt source |
 
+The initial Hub artifacts are frozen as
+[`dataset v1.0`](https://huggingface.co/datasets/xlr8harder/synthid-qwen3-4b-instruct-2507-wildchat/tree/v1.0)
+and
+[`detectors v1.0`](https://huggingface.co/xlr8harder/synthid-qwen3-4b-instruct-2507-detectors/tree/v1.0).
+
 The primary corpus uses Qwen3-4B-Instruct-2507 at native BF16 with the paper
 sampling profile: temperature 0.7, top-k 100, top-p 1.0, and min-p 0. The
 dataset card records this profile on every row. The experiment-only Key-A and
@@ -248,7 +253,7 @@ Train the key-A detector directly from the Hub dataset:
 ```bash
 uv run --extra detector python scripts/train_synthid_detector.py \
   --dataset xlr8harder/synthid-qwen3-4b-instruct-2507-wildchat \
-  --dataset-revision DATASET_COMMIT \
+  --dataset-revision v1.0 \
   --base-dataset-config qwen_unwatermarked \
   --watermarked-dataset-config qwen_synthid_key_a \
   --watermark-config reference/experiment-keys/key-a.json \
@@ -266,7 +271,7 @@ uv run --extra detector python scripts/detect_synthid.py \
   --dataset xlr8harder/synthid-qwen3-4b-instruct-2507-wildchat \
   --dataset-config qwen_synthid_key_a \
   --dataset-split unmatched_test \
-  --dataset-revision DATASET_COMMIT \
+  --dataset-revision v1.0 \
   --device cpu \
   --output key-a-unmatched-test-scores.json
 ```
