@@ -49,3 +49,25 @@ The source and rewritten rates use each arm's matching frozen detector at 200
 tokens. Confidence intervals are Wilson 95% intervals. The attack cohort used
 only a token-length acceptance gate, so the figure explicitly avoids claiming
 independently judged semantic equivalence.
+
+## 05 — Cross-corpus false-positive rates
+
+Source report:
+
+- `exports/synthid-qwen3-4b-instruct-2507-detectors-release-v2/detector-grid-report.json`
+- published as [`detector-grid-report.json`](https://huggingface.co/xlr8harder/synthid-qwen3-4b-instruct-2507-detectors/blob/v1.0/detector-grid-report.json)
+
+The figure applies each detector's frozen threshold, calibrated to target 1%
+FPR on its declared validation-negative corpus, to six held-out negative test
+corpora at 200 visible tokens. “Wrong key” means Key-B text for Key-A
+detectors and Key-A text for Key-B detectors. The cells contain 2,103–8,267
+eligible texts each. The maximum rate is 2.78%, for the Key-A detector trained
+against human ELI5 when evaluated on unmatched unwatermarked Qwen responses.
+
+Regenerate the SVG from the release grid with:
+
+```bash
+python scripts/render_cross_corpus_fpr_figure.py \
+  --report exports/synthid-qwen3-4b-instruct-2507-detectors-release-v2/detector-grid-report.json \
+  --output article/figures/05-cross-corpus-fpr.svg
+```

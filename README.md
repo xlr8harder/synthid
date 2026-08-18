@@ -42,6 +42,8 @@ must not be reused for deployment.
 
 ![SynthID detection by evaluated length](article/figures/01-detection-by-length.png)
 
+![SynthID cross-corpus false-positive rates](article/figures/05-cross-corpus-fpr.png)
+
 ![SynthID sampling factorial](article/figures/02-sampling-factorial.png)
 
 ![SynthID quality benchmarks](article/figures/03-quality-benchmarks.png)

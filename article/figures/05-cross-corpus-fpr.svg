@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1140" viewBox="0 0 1600 1140" role="img" aria-labelledby="title desc">
+  <title id="title">SynthID: False-positive rates drift across corpora</title>
+  <desc id="desc">A six-by-six heatmap of held-out false-positive rates. The highest rate is 2.78 percent after thresholds were calibrated to one percent.</desc>
+  <rect width="1600" height="1140" fill="#FFFFFF"/>
+  <defs>
+    <linearGradient id="legend" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="33.333%" stop-color="#DBEAFE"/>
+      <stop offset="50%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FEC29A"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #172033; }
+    .title { font-size: 46px; font-weight: 750; letter-spacing: -1px; }
+    .subtitle { font-size: 23px; fill: #566176; }
+    .head { font-size: 18px; font-weight: 700; fill: #445066; letter-spacing: .25px; }
+    .row-main { font-size: 21px; font-weight: 700; }
+    .row-sub { font-size: 18px; fill: #667085; }
+    .value { font-size: 27px; font-weight: 760; }
+    .note { font-size: 18px; fill: #667085; }
+    .legend { font-size: 17px; fill: #667085; }
+  </style>
+
+  <text class="title" x="100" y="92" text-anchor="start">SynthID: False-positive rates drift across corpora</text>
+  <text class="subtitle" x="100" y="138" text-anchor="start">Held-out rates reach 2.78% after thresholds were calibrated to 1% on each detector’s validation negative</text>
+
+  <rect x="100" y="230" width="1400" height="672" rx="18" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="2"/>
+  <path d="M100 248a18 18 0 0 1 18-18h1364a18 18 0 0 1 18 18v102H100z" fill="#F5F7FA"/>
+  <text class="head" x="130" y="268" text-anchor="start">DETECTOR</text>
+  <text class="head" x="130" y="294" text-anchor="start">TRAINING NEGATIVE</text>
+  <text class="head" x="130" y="320" text-anchor="start">+ WATERMARK KEY</text>
+  <text class="head" x="510" y="286" text-anchor="middle">BASE QWEN</text>
+  <text class="head" x="510" y="316" text-anchor="middle">MATCHED</text>
+  <text class="head" x="690" y="286" text-anchor="middle">BASE QWEN</text>
+  <text class="head" x="690" y="316" text-anchor="middle">UNMATCHED</text>
+  <text class="head" x="870" y="286" text-anchor="middle">WRONG KEY</text>
+  <text class="head" x="870" y="316" text-anchor="middle">MATCHED</text>
+  <text class="head" x="1050" y="286" text-anchor="middle">WRONG KEY</text>
+  <text class="head" x="1050" y="316" text-anchor="middle">UNMATCHED</text>
+  <text class="head" x="1230" y="286" text-anchor="middle">HUMAN</text>
+  <text class="head" x="1230" y="316" text-anchor="middle">ELI5</text>
+  <text class="head" x="1410" y="286" text-anchor="middle">OTHER MODELS</text>
+  <text class="head" x="1410" y="316" text-anchor="middle">WILDCHAT</text>
+  <line x1="100" y1="350" x2="1500" y2="350" stroke="#DDE3EC" stroke-width="2"/>
+  <line x1="420" y1="230" x2="420" y2="902" stroke="#DDE3EC" stroke-width="2"/>
+  <rect x="101" y="351" width="318" height="91" fill="#FFFFFF"/>
+  <text class="row-main" x="130" y="389" text-anchor="start">Unwatermarked Qwen</text>
+  <text class="row-sub" x="130" y="417" text-anchor="start">detector Key A</text>
+  <rect x="421" y="351" width="178" height="90" fill="#ECEEE4"/>
+  <text class="value" x="510" y="407" text-anchor="middle">1.24%</text>
+  <rect x="601" y="351" width="178" height="90" fill="#EFEFDF"/>
+  <text class="value" x="690" y="407" text-anchor="middle">1.28%</text>
+  <rect x="781" y="351" width="178" height="90" fill="#DEEBFA"/>
+  <text class="value" x="870" y="407" text-anchor="middle">1.04%</text>
+  <rect x="961" y="351" width="178" height="90" fill="#E3ECF1"/>
+  <text class="value" x="1050" y="407" text-anchor="middle">1.12%</text>
+  <rect x="1141" y="351" width="178" height="90" fill="#DEECFE"/>
+  <text class="value" x="1230" y="407" text-anchor="middle">0.86%</text>
+  <rect x="1321" y="351" width="178" height="90" fill="#E1ECF4"/>
+  <text class="value" x="1410" y="407" text-anchor="middle">1.09%</text>
+  <line x1="100" y1="442" x2="1500" y2="442" stroke="#E5E9F0" stroke-width="1"/>
+  <rect x="101" y="443" width="318" height="91" fill="#FAFBFC"/>
+  <text class="row-main" x="130" y="481" text-anchor="start">Unwatermarked Qwen</text>
+  <text class="row-sub" x="130" y="509" text-anchor="start">detector Key B</text>
+  <rect x="421" y="443" width="178" height="90" fill="#DFEDFE"/>
+  <text class="value" x="510" y="499" text-anchor="middle">0.78%</text>
+  <rect x="601" y="443" width="178" height="90" fill="#E2EEFE"/>
+  <text class="value" x="690" y="499" text-anchor="middle">0.67%</text>
+  <rect x="781" y="443" width="178" height="90" fill="#DCEBFE"/>
+  <text class="value" x="870" y="499" text-anchor="middle">0.95%</text>
+  <rect x="961" y="443" width="178" height="90" fill="#E0EDFE"/>
+  <text class="value" x="1050" y="499" text-anchor="middle">0.73%</text>
+  <rect x="1141" y="443" width="178" height="90" fill="#DFECFE"/>
+  <text class="value" x="1230" y="499" text-anchor="middle">0.81%</text>
+  <rect x="1321" y="443" width="178" height="90" fill="#E1EEFE"/>
+  <text class="value" x="1410" y="499" text-anchor="middle">0.70%</text>
+  <line x1="100" y1="534" x2="1500" y2="534" stroke="#CBD3DF" stroke-width="3"/>
+  <rect x="101" y="535" width="318" height="91" fill="#FFFFFF"/>
+  <text class="row-main" x="130" y="573" text-anchor="start">Human ELI5</text>
+  <text class="row-sub" x="130" y="601" text-anchor="start">detector Key A</text>
+  <rect x="421" y="535" width="178" height="90" fill="#FED6AC"/>
+  <text class="value" x="510" y="591" text-anchor="middle">2.39%</text>
+  <rect x="601" y="535" width="178" height="90" fill="#FEC9A1"/>
+  <text class="value" x="690" y="591" text-anchor="middle">2.78%</text>
+  <rect x="781" y="535" width="178" height="90" fill="#FED4AB"/>
+  <text class="value" x="870" y="591" text-anchor="middle">2.44%</text>
+  <rect x="961" y="535" width="178" height="90" fill="#FED8AE"/>
+  <text class="value" x="1050" y="591" text-anchor="middle">2.34%</text>
+  <rect x="1141" y="535" width="178" height="90" fill="#F6F1D4"/>
+  <text class="value" x="1230" y="591" text-anchor="middle">1.38%</text>
+  <rect x="1321" y="535" width="178" height="90" fill="#FEF1C5"/>
+  <text class="value" x="1410" y="591" text-anchor="middle">1.57%</text>
+  <line x1="100" y1="626" x2="1500" y2="626" stroke="#E5E9F0" stroke-width="1"/>
+  <rect x="101" y="627" width="318" height="91" fill="#FAFBFC"/>
+  <text class="row-main" x="130" y="665" text-anchor="start">Human ELI5</text>
+  <text class="row-sub" x="130" y="693" text-anchor="start">detector Key B</text>
+  <rect x="421" y="627" width="178" height="90" fill="#FEE8BD"/>
+  <text class="value" x="510" y="683" text-anchor="middle">1.82%</text>
+  <rect x="601" y="627" width="178" height="90" fill="#FEEFC3"/>
+  <text class="value" x="690" y="683" text-anchor="middle">1.62%</text>
+  <rect x="781" y="627" width="178" height="90" fill="#FEE9BE"/>
+  <text class="value" x="870" y="683" text-anchor="middle">1.81%</text>
+  <rect x="961" y="627" width="178" height="90" fill="#FEEFC3"/>
+  <text class="value" x="1050" y="683" text-anchor="middle">1.62%</text>
+  <rect x="1141" y="627" width="178" height="90" fill="#DCEBFE"/>
+  <text class="value" x="1230" y="683" text-anchor="middle">0.95%</text>
+  <rect x="1321" y="627" width="178" height="90" fill="#FEEEC2"/>
+  <text class="value" x="1410" y="683" text-anchor="middle">1.65%</text>
+  <line x1="100" y1="718" x2="1500" y2="718" stroke="#CBD3DF" stroke-width="3"/>
+  <rect x="101" y="719" width="318" height="91" fill="#FFFFFF"/>
+  <text class="row-main" x="130" y="757" text-anchor="start">Original WildChat</text>
+  <text class="row-sub" x="130" y="785" text-anchor="start">detector Key A</text>
+  <rect x="421" y="719" width="178" height="90" fill="#FEF3C7"/>
+  <text class="value" x="510" y="775" text-anchor="middle">1.50%</text>
+  <rect x="601" y="719" width="178" height="90" fill="#FAF2CE"/>
+  <text class="value" x="690" y="775" text-anchor="middle">1.44%</text>
+  <rect x="781" y="719" width="178" height="90" fill="#F0EFDD"/>
+  <text class="value" x="870" y="775" text-anchor="middle">1.30%</text>
+  <rect x="961" y="719" width="178" height="90" fill="#F0EFDD"/>
+  <text class="value" x="1050" y="775" text-anchor="middle">1.30%</text>
+  <rect x="1141" y="719" width="178" height="90" fill="#E4EFFE"/>
+  <text class="value" x="1230" y="775" text-anchor="middle">0.57%</text>
+  <rect x="1321" y="719" width="178" height="90" fill="#DEECFE"/>
+  <text class="value" x="1410" y="775" text-anchor="middle">0.86%</text>
+  <line x1="100" y1="810" x2="1500" y2="810" stroke="#E5E9F0" stroke-width="1"/>
+  <rect x="101" y="811" width="318" height="91" fill="#FAFBFC"/>
+  <text class="row-main" x="130" y="849" text-anchor="start">Original WildChat</text>
+  <text class="row-sub" x="130" y="877" text-anchor="start">detector Key B</text>
+  <rect x="421" y="811" width="178" height="90" fill="#EEEFE0"/>
+  <text class="value" x="510" y="867" text-anchor="middle">1.27%</text>
+  <rect x="601" y="811" width="178" height="90" fill="#EAEEE6"/>
+  <text class="value" x="690" y="867" text-anchor="middle">1.22%</text>
+  <rect x="781" y="811" width="178" height="90" fill="#E6EDEC"/>
+  <text class="value" x="870" y="867" text-anchor="middle">1.16%</text>
+  <rect x="961" y="811" width="178" height="90" fill="#DDEBFB"/>
+  <text class="value" x="1050" y="867" text-anchor="middle">1.03%</text>
+  <rect x="1141" y="811" width="178" height="90" fill="#DDEBFE"/>
+  <text class="value" x="1230" y="867" text-anchor="middle">0.90%</text>
+  <rect x="1321" y="811" width="178" height="90" fill="#E1ECF4"/>
+  <text class="value" x="1410" y="867" text-anchor="middle">1.09%</text>
+  <rect x="420" y="962" width="600" height="24" rx="6" fill="url(#legend)" stroke="#D7DEE8"/>
+  <text class="legend" x="420" y="1016" text-anchor="start">0%</text>
+  <text class="legend" x="620" y="1016" text-anchor="middle">1%</text>
+  <text class="legend" x="820" y="1016" text-anchor="middle">2%</text>
+  <text class="legend" x="1020" y="1016" text-anchor="end">3%</text>
+  <text class="note" x="1055" y="981" text-anchor="start">FALSE-POSITIVE RATE</text>
+  <text class="note" x="100" y="1064" text-anchor="start">Wrong key means Key B text for Key-A detectors and Key A text for Key-B detectors.</text>
+  <text class="note" x="100" y="1096" text-anchor="start">Held-out tests use 200 visible tokens; N = 2,103–8,267 eligible texts per cell. Thresholds remain frozen across columns.</text>
+</svg>
