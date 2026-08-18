@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vllm-synthid"
+version = "0.1.0"
+description = "A sparse, Hugging Face-compatible SynthID Text logits processor for vLLM"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4"]
+classifiers = ["License :: OSI Approved :: MIT License"]
+
+[project.optional-dependencies]
+detector = [
+  "datasets>=4.0",
+  "numpy>=2",
+  "transformers>=4.57.6,<5",
+]
+eval = [
+  "duckdb>=1.4",
+  "httpx>=0.28",
+  "pyyaml>=6.0",
+  "regex>=2024.11.6",
+]
+test = [
+  "pytest>=8",
+  "transformers>=4.57.6,<5",
+]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+ignore = ["TRY004"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vllm_synthid"]

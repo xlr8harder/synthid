@@ -1,0 +1,12 @@
+{
+  "bytes": 524288,
+  "encoding": "little-endian signed int64, one 0-or-1 value per entry",
+  "entries": 65536,
+  "filename": "sampling-table-seed0-cuda.int64le",
+  "generator_device_type": "cuda",
+  "producer": "transformers.SynthIDTextWatermarkLogitsProcessor",
+  "sampling_table_seed": 0,
+  "schema": "synthid-sampling-table/v1",
+  "sha256": "cb6af87dfb8414177e71cbc9c2790a771a8018ce1925916b160ab1b8f327dbad",
+  "torch": "2.13.0+cu130"
+}

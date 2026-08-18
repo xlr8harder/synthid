@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">SynthID: Nucleus sampling cuts detection roughly in half</title>
+  <desc id="desc">A two by two matrix of detection rates for top-k 100 or 20 and top-p 1.0 or 0.8.</desc>
+  <rect width="1600" height="980" fill="#FFFFFF"/>
+  <style>
+    text { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #172033; }
+    .title { font-size: 50px; font-weight: 750; letter-spacing: -1px; }
+    .subtitle { font-size: 25px; fill: #566176; }
+    .axis { font-size: 23px; font-weight: 700; fill: #445066; letter-spacing: .3px; }
+    .cell { font-size: 52px; font-weight: 780; }
+    .small { font-size: 21px; fill: #667085; }
+    .note { font-size: 19px; fill: #667085; }
+  </style>
+
+  <text class="title" x="100" y="100">SynthID: Nucleus sampling cuts detection roughly in half</text>
+  <text class="subtitle" x="100" y="148">Key-A detector · 200-token samples · same frozen threshold across all four sampler settings</text>
+
+  <text class="axis" x="790" y="232" text-anchor="middle">TOP-P</text>
+  <text class="axis" x="790" y="285" text-anchor="middle">1.0</text>
+  <text class="axis" x="1240" y="285" text-anchor="middle">0.8</text>
+  <text class="axis" x="125" y="550" text-anchor="middle" transform="rotate(-90 125 550)">TOP-K</text>
+  <text class="axis" x="350" y="444" text-anchor="middle">100</text>
+  <text class="axis" x="350" y="704" text-anchor="middle">20</text>
+
+  <rect x="540" y="320" width="500" height="235" rx="18" fill="#E1ECFF" stroke="#B6CCF5" stroke-width="2"/>
+  <rect x="1040" y="320" width="400" height="235" rx="18" fill="#FFF1DF" stroke="#F3D0A4" stroke-width="2"/>
+  <rect x="540" y="555" width="500" height="235" rx="18" fill="#E4EEFF" stroke="#B6CCF5" stroke-width="2"/>
+  <rect x="1040" y="555" width="400" height="235" rx="18" fill="#FFF2E2" stroke="#F3D0A4" stroke-width="2"/>
+
+  <text class="cell" x="790" y="437" text-anchor="middle">70.8%</text>
+  <text class="small" x="790" y="482" text-anchor="middle">true-positive rate</text>
+  <text class="cell" x="1240" y="437" text-anchor="middle">34.0%</text>
+  <text class="small" x="1240" y="482" text-anchor="middle">true-positive rate</text>
+  <text class="cell" x="790" y="672" text-anchor="middle">69.6%</text>
+  <text class="small" x="790" y="717" text-anchor="middle">true-positive rate</text>
+  <text class="cell" x="1240" y="672" text-anchor="middle">33.8%</text>
+  <text class="small" x="1240" y="717" text-anchor="middle">true-positive rate</text>
+
+  <path d="M1005 822H540" stroke="#2563EB" stroke-width="5" stroke-linecap="round"/>
+  <path d="M1010 822H1440" stroke="#E59A3A" stroke-width="5" stroke-linecap="round"/>
+  <text x="540" y="865" font-size="23" font-weight="700" fill="#2563EB">NO NUCLEUS TRUNCATION</text>
+  <text x="1440" y="865" font-size="23" font-weight="700" fill="#B66B16" text-anchor="end">TOP-P = 0.8</text>
+
+  <text class="note" x="100" y="924">Common cohort: 797 eligible prompt pairs per setting. Percentages use the validation-calibrated 1% FPR operating point.</text>
+</svg>

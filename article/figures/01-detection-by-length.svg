@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">SynthID: Detection strengthens with text length</title>
+  <desc id="desc">A table showing Key A and Key B true-positive rates at 50, 100, 200, and 400 evaluated tokens.</desc>
+  <rect width="1600" height="980" fill="#FFFFFF"/>
+  <style>
+    text { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #172033; }
+    .title { font-size: 50px; font-weight: 750; letter-spacing: -1px; }
+    .subtitle { font-size: 25px; fill: #566176; }
+    .head { font-size: 23px; font-weight: 700; fill: #445066; letter-spacing: .3px; }
+    .label { font-size: 30px; font-weight: 650; }
+    .value { font-size: 31px; font-weight: 740; }
+    .note { font-size: 19px; fill: #667085; }
+  </style>
+
+  <text class="title" x="100" y="100">SynthID: Detection strengthens with text length</text>
+  <text class="subtitle" x="100" y="148">True-positive rate at thresholds calibrated to 1% validation false-positive rate</text>
+
+  <rect x="100" y="210" width="1400" height="620" rx="18" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="2"/>
+  <path d="M100 228a18 18 0 0 1 18-18h1364a18 18 0 0 1 18 18v108H100z" fill="#F5F7FA"/>
+  <line x1="100" y1="336" x2="1500" y2="336" stroke="#DDE3EC" stroke-width="2"/>
+  <line x1="520" y1="210" x2="520" y2="830" stroke="#E5E9F0" stroke-width="2"/>
+  <line x1="1010" y1="210" x2="1010" y2="830" stroke="#E5E9F0" stroke-width="2"/>
+
+  <text class="head" x="140" y="286">EVALUATED LENGTH</text>
+  <circle cx="576" cy="278" r="8" fill="#2563EB"/>
+  <text class="head" x="600" y="286">KEY A TPR</text>
+  <circle cx="1066" cy="278" r="8" fill="#7C3AED"/>
+  <text class="head" x="1090" y="286">KEY B TPR</text>
+
+  <rect x="101" y="337" width="1398" height="123" fill="#FFFFFF"/>
+  <rect x="101" y="460" width="1398" height="123" fill="#FAFBFC"/>
+  <rect x="101" y="583" width="1398" height="123" fill="#FFFFFF"/>
+  <rect x="101" y="706" width="1398" height="123" fill="#FAFBFC"/>
+  <line x1="100" y1="460" x2="1500" y2="460" stroke="#E7EBF1"/>
+  <line x1="100" y1="583" x2="1500" y2="583" stroke="#E7EBF1"/>
+  <line x1="100" y1="706" x2="1500" y2="706" stroke="#E7EBF1"/>
+
+  <text class="label" x="140" y="413">50 tokens</text>
+  <rect x="570" y="381" width="258" height="40" rx="8" fill="#DCE9FF"/>
+  <rect x="570" y="381" width="40" height="40" rx="8" fill="#2563EB"/>
+  <text class="value" x="865" y="414">15.6%</text>
+  <rect x="1060" y="381" width="258" height="40" rx="8" fill="#E9E1FF"/>
+  <rect x="1060" y="381" width="36" height="40" rx="8" fill="#7C3AED"/>
+  <text class="value" x="1355" y="414">13.9%</text>
+
+  <text class="label" x="140" y="536">100 tokens</text>
+  <rect x="570" y="504" width="258" height="40" rx="8" fill="#DCE9FF"/>
+  <rect x="570" y="504" width="97" height="40" rx="8" fill="#2563EB"/>
+  <text class="value" x="865" y="537">37.6%</text>
+  <rect x="1060" y="504" width="258" height="40" rx="8" fill="#E9E1FF"/>
+  <rect x="1060" y="504" width="92" height="40" rx="8" fill="#7C3AED"/>
+  <text class="value" x="1355" y="537">35.8%</text>
+
+  <text class="label" x="140" y="659">200 tokens</text>
+  <rect x="570" y="627" width="258" height="40" rx="8" fill="#DCE9FF"/>
+  <rect x="570" y="627" width="183" height="40" rx="8" fill="#2563EB"/>
+  <text class="value" x="865" y="660">71.1%</text>
+  <rect x="1060" y="627" width="258" height="40" rx="8" fill="#E9E1FF"/>
+  <rect x="1060" y="627" width="174" height="40" rx="8" fill="#7C3AED"/>
+  <text class="value" x="1355" y="660">67.5%</text>
+
+  <text class="label" x="140" y="782">400 tokens</text>
+  <rect x="570" y="750" width="258" height="40" rx="8" fill="#DCE9FF"/>
+  <rect x="570" y="750" width="232" height="40" rx="8" fill="#2563EB"/>
+  <text class="value" x="865" y="783">89.8%</text>
+  <rect x="1060" y="750" width="258" height="40" rx="8" fill="#E9E1FF"/>
+  <rect x="1060" y="750" width="229" height="40" rx="8" fill="#7C3AED"/>
+  <text class="value" x="1355" y="783">88.9%</text>
+
+  <text class="note" x="100" y="892">Qwen3-4B-Instruct-2507 · same-model matched detectors · paper sampler: temperature 0.7, top-k 100, top-p 1.0</text>
+  <text class="note" x="100" y="926">Positive test cohorts use previously unseen matched prompts. Values are positive-call rates at each detector’s frozen operating point.</text>
+</svg>

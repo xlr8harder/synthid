@@ -1,0 +1,51 @@
+{
+  "schema": "synthid-container-validation/v1",
+  "validated_at": "2026-08-18T14:41:51Z",
+  "publication_strategy": "digest-pinned Dockerfile and build instructions; no hosted image in the initial release",
+  "base_image": {
+    "reference": "vllm/vllm-openai:v0.18.1",
+    "multi_platform_manifest_digest": "sha256:228113d30448941e7a845f57ef0b3d3ea74ffda81be72ded4f8d6dfab0124fe6"
+  },
+  "validated_local_image": {
+    "tag": "synthid-vllm:0.1.0",
+    "oci_digest": "sha256:8506b9b9fe780f7f975eeb063ab7020c97d7b97f2c6e24147007b4b6c7d86ad9"
+  },
+  "environment": {
+    "device": "NVIDIA GeForce RTX 5090",
+    "python": "3.12.13",
+    "torch": "2.10.0+cu129",
+    "transformers": "4.57.6",
+    "vllm": "0.18.1"
+  },
+  "contract_and_parity_tests": {
+    "passed": 7,
+    "failed": 0,
+    "junit_sha256": "e2e3e78ff7f49dfe5324793235376d6d5538d589f3d344df0cffad7453277d49"
+  },
+  "paper_sampler_parity": {
+    "temperature": 0.7,
+    "top_k": 100,
+    "top_p": 1.0,
+    "vocab_size": 151936,
+    "steps": 128,
+    "sampling_table_bit_exact": true,
+    "g_values_bit_exact": true,
+    "dense_logits_bit_exact": true,
+    "max_sparse_support_probability_abs_delta": 3.5762786865234375e-7,
+    "declared_probability_tolerance": 1e-6,
+    "report_sha256": "789d89d308fc47893ac261fbdb9d67e35256171108785604de89ac31e00bcb5c"
+  },
+  "real_engine_smoke": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "dtype": "bfloat16",
+    "async_scheduling": false,
+    "arms": [
+      "ordinary_vllm",
+      "synthid_key_a"
+    ],
+    "responses": 2,
+    "tokens_per_response": 64,
+    "report_sha256": "54ecb561cdbcd25f3cd73731fc0c37d2d519a50cf117ffb27759c584e8c017d2"
+  }
+}
