@@ -7,7 +7,7 @@ link back to GitHub.
 
 ## Code repository
 
-Stage the code at `https://github.com/xlr8harder/synthid`.
+The code is published at `https://github.com/xlr8harder/synthid`.
 
 Ship:
 
@@ -48,8 +48,8 @@ table hash. Every row repeats the effective sampler profile in
 `sampling_parameters` and keeps arm-specific public SynthID settings and key
 commitments in `watermark_parameters`.
 
-The code README and dataset card must link to one another at immutable release
-revisions. The staged repository ID is
+The code README and dataset card link to one another. The published repository
+ID is
 `xlr8harder/synthid-qwen3-4b-instruct-2507-wildchat`.
 
 The primary release profile is `synthid-paper-t0.7-k100-p1.0`: temperature
@@ -60,7 +60,7 @@ Hub repository without adding an explicit sampler-profile namespace.
 
 ## Detector repository
 
-Stage the detector family under
+The detector family is published under
 `xlr8harder/synthid-qwen3-4b-instruct-2507-detectors`. Keep independently
 loadable model bundles in comparison-specific subfolders, beginning with
 `same-model-matched/key-a` and `same-model-matched/key-b`. Future variants can

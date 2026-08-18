@@ -29,7 +29,7 @@ generated corpora, and the deferred blind removal scripts; and rejects either
 complete experiment key sequence anywhere outside its one approved file.
 
 The package builds as both a pure-Python wheel and source distribution. The
-current CPU test gate passes 67 tests; two vLLM integration tests are skipped
+current CPU test gate passes 74 tests; two vLLM integration checks are skipped
 on this host because vLLM is not installed here.
 
 The digest-pinned release container passed its final RTX 5090 gate with Python

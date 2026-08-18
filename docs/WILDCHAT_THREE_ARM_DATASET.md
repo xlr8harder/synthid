@@ -156,8 +156,10 @@ timestamps, queue identities, and the relative path plus SHA-256 of the raw
 local response. The dataset card and export manifest also state the exact
 sampler profile. The raw response archive is never overwritten by export.
 
-The complete primary export is locally staged at
-`exports/wildchat-qwen3-4b-three-arm-paper-sampling-v1/`. It contains 120,000
-rows with zero missing jobs and repeats the effective sampler fields on every
-row. The older `exports/wildchat-qwen3-4b-three-arm-full-v1/` tree is the
-Qwen-default comparison profile, not the primary public dataset.
+The complete primary export is locally preserved at
+`exports/wildchat-qwen3-4b-three-arm-paper-sampling-v1/` and published as
+[`xlr8harder/synthid-qwen3-4b-instruct-2507-wildchat`](https://huggingface.co/datasets/xlr8harder/synthid-qwen3-4b-instruct-2507-wildchat/tree/v1.0).
+It contains 120,000 rows with zero missing jobs and repeats the effective
+sampler fields on every row. The older
+`exports/wildchat-qwen3-4b-three-arm-full-v1/` tree is the Qwen-default
+comparison profile, not the primary public dataset.

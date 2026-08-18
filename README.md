@@ -187,13 +187,14 @@ holdouts, metrics, controls, and cost envelope are specified in
 The exact scope of the Hugging Face compatibility claim, including the
 device-dependent sampling-table caveat, is documented in
 [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md).
-The exact three-repository publication boundary and remaining release gates are
-tracked in [docs/RELEASE.md](docs/RELEASE.md).
+The exact three-repository publication boundary is tracked in
+[docs/RELEASE.md](docs/RELEASE.md).
 
 ## Public reproduction workflow
 
-The intended public artifact is this single small code repository plus one
-Hugging Face dataset repository. The code repository contains:
+The public release consists of this canonical code repository, one Hugging
+Face dataset repository, and one Hugging Face detector repository. The code
+repository contains:
 
 - the installable vLLM V1 plugin under `src/vllm_synthid/`;
 - bit-exact integer-core and dense-reference Hugging Face conformance tests;
@@ -208,9 +209,9 @@ The cleaned prompt source is
 [`xlr8harder/wildchat-filtered-rated-prompts`](https://huggingface.co/datasets/xlr8harder/wildchat-filtered-rated-prompts),
 pinned by the experiment manifest to revision
 `96357ecb1ff1291aba8fb9d9d1bcbbf38651f08e`. The generated Qwen dataset is
-staged for
+published as
 [`xlr8harder/synthid-qwen3-4b-instruct-2507-wildchat`](https://huggingface.co/datasets/xlr8harder/synthid-qwen3-4b-instruct-2507-wildchat).
-The trained detector variants are staged together under
+The trained detector variants are published together under
 `xlr8harder/synthid-qwen3-4b-instruct-2507-detectors` so comparison families
 can share one model card while remaining independently loadable by subfolder.
 
