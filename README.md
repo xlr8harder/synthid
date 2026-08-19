@@ -20,6 +20,8 @@ The initial Hub artifacts are frozen as
 [`dataset v1.0`](https://huggingface.co/datasets/xlr8harder/synthid-qwen3-4b-instruct-2507-wildchat/tree/v1.0)
 and
 [`detectors v1.0`](https://huggingface.co/xlr8harder/synthid-qwen3-4b-instruct-2507-detectors/tree/v1.0).
+The official weighted-mean control and its raw-score amendment are frozen as
+[`detectors v1.1`](https://huggingface.co/xlr8harder/synthid-qwen3-4b-instruct-2507-detectors/tree/v1.1).
 
 The primary corpus uses Qwen3-4B-Instruct-2507 at native BF16 with the paper
 sampling profile: temperature 0.7, top-k 100, top-p 1.0, and min-p 0. The
