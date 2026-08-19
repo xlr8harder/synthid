@@ -1,0 +1,16 @@
+{
+  "schema": "synthid-training-free-score-parity/v1",
+  "reference_commit": "addb4a158143c7c6851a1308f78b89fceed59683",
+  "reference_source": "https://github.com/google-deepmind/synthid-text/blob/addb4a158143c7c6851a1308f78b89fceed59683/src/synthid_text/detector_mean.py",
+  "reference_file_sha256": "584f12aa376e9106e6e6d4dd8bf3d5572c04996c844ffddeff37e1a1a15680f9",
+  "jax_version": "0.11.1",
+  "torch_version": "2.13.0+cu130",
+  "input_shape": [
+    17,
+    196,
+    30
+  ],
+  "random_seed": 20260819,
+  "mean_max_abs_error": 0.0,
+  "weighted_mean_max_abs_error": 5.960464477539063e-08
+}

@@ -363,7 +363,9 @@ Required negative controls:
 - permute arm labels before fitting;
 - train a baseline-vs-baseline seed classifier to expose prompt/length leaks;
 - evaluate length-matched classes as well as natural lengths;
-- compare the training-free mean/weighted-mean score with the Bayesian model;
+- compare the training-free mean/weighted-mean score with the Bayesian model
+  (completed for the released 200-token grid; see
+  `docs/DETECTOR_SCORE_FAMILY_AMENDMENT.md`);
 - keep a generic keyless text classifier as a separate adversarial diagnostic.
 
 The keyless classifier can otherwise learn refusals, response length, or

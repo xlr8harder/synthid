@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1140" viewBox="0 0 1600 1140" role="img" aria-labelledby="title desc">
+  <title id="title">SynthID: Score choice changes cross-corpus calibration</title>
+  <desc id="desc">A graphical table comparing Bayesian, weighted-mean, and simple-mean detection and worst false-positive rates.</desc>
+  <rect width="1600" height="1140" fill="#FFFFFF"/>
+  <style>
+    text { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #172033; }
+    .title { font-size: 44px; font-weight: 750; letter-spacing: -1px; }
+    .subtitle { font-size: 22px; fill: #566176; }
+    .head { font-size: 18px; font-weight: 750; fill: #445066; letter-spacing: .3px; }
+    .head-sub { font-size: 15px; font-weight: 650; fill: #667085; letter-spacing: .35px; }
+    .row-main { font-size: 21px; font-weight: 700; }
+    .row-sub { font-size: 18px; fill: #667085; }
+    .value { font-size: 25px; font-weight: 760; }
+    .note { font-size: 18px; fill: #667085; }
+    .legend { font-size: 17px; fill: #667085; }
+  </style>
+  <text class="title" x="100" y="88" text-anchor="start">SynthID: Score choice changes cross-corpus calibration</text>
+  <text class="subtitle" x="100" y="134" text-anchor="start">Matching-key TPR and worst held-out FPR at 200 tokens; every threshold targets 1% validation FPR</text>
+  <rect x="100" y="226" width="1400" height="686" rx="18" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="2"/>
+  <path d="M100 244a18 18 0 0 1 18-18h1364a18 18 0 0 1 18 18v116H100z" fill="#F5F7FA"/>
+  <text class="head" x="130" y="270" text-anchor="start">THRESHOLD CALIBRATION</text>
+  <text class="head" x="130" y="296" text-anchor="start">NEGATIVE + KEY</text>
+  <text class="head" x="600" y="265" text-anchor="middle">BAYESIAN</text>
+  <text class="head-sub" x="600" y="291" text-anchor="middle">LEARNED</text>
+  <text class="head-sub" x="510" y="329" text-anchor="middle">MATCHED TPR</text>
+  <text class="head-sub" x="690" y="329" text-anchor="middle">MAX TEST FPR</text>
+  <text class="head" x="960" y="265" text-anchor="middle">WEIGHTED MEAN</text>
+  <text class="head-sub" x="960" y="291" text-anchor="middle">NO TRAINING</text>
+  <text class="head-sub" x="870" y="329" text-anchor="middle">MATCHED TPR</text>
+  <text class="head-sub" x="1050" y="329" text-anchor="middle">MAX TEST FPR</text>
+  <text class="head" x="1320" y="265" text-anchor="middle">SIMPLE MEAN</text>
+  <text class="head-sub" x="1320" y="291" text-anchor="middle">NO TRAINING</text>
+  <text class="head-sub" x="1230" y="329" text-anchor="middle">MATCHED TPR</text>
+  <text class="head-sub" x="1410" y="329" text-anchor="middle">MAX TEST FPR</text>
+  <line x1="100" y1="360" x2="1500" y2="360" stroke="#DDE3EC" stroke-width="2"/>
+  <line x1="420" y1="226" x2="420" y2="912" stroke="#DDE3EC" stroke-width="2"/>
+  <rect x="101" y="361" width="318" height="91" fill="#FFFFFF"/>
+  <text class="row-main" x="130" y="399" text-anchor="start">Unwatermarked Qwen</text>
+  <text class="row-sub" x="130" y="428" text-anchor="start">detector Key A</text>
+  <rect x="421" y="361" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="601" y="361" width="178" height="90" fill="#EFEFDF"/>
+  <text class="value" x="510" y="418" text-anchor="middle">71.1%</text>
+  <text class="value" x="690" y="418" text-anchor="middle">1.28%</text>
+  <line x1="600" y1="360" x2="600" y2="452" stroke="#E5E9F0"/>
+  <rect x="781" y="361" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="961" y="361" width="178" height="90" fill="#F2F0DA"/>
+  <text class="value" x="870" y="418" text-anchor="middle">72.6%</text>
+  <text class="value" x="1050" y="418" text-anchor="middle">1.33%</text>
+  <line x1="960" y1="360" x2="960" y2="452" stroke="#E5E9F0"/>
+  <rect x="1141" y="361" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="1321" y="361" width="178" height="90" fill="#EBEEE5"/>
+  <text class="value" x="1230" y="418" text-anchor="middle">62.8%</text>
+  <text class="value" x="1410" y="418" text-anchor="middle">1.23%</text>
+  <line x1="1320" y1="360" x2="1320" y2="452" stroke="#E5E9F0"/>
+  <line x1="100" y1="452" x2="1500" y2="452" stroke="#E5E9F0" stroke-width="1"/>
+  <rect x="101" y="453" width="318" height="91" fill="#FAFBFC"/>
+  <text class="row-main" x="130" y="491" text-anchor="start">Unwatermarked Qwen</text>
+  <text class="row-sub" x="130" y="520" text-anchor="start">detector Key B</text>
+  <rect x="421" y="453" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="601" y="453" width="178" height="90" fill="#DCEBFE"/>
+  <text class="value" x="510" y="510" text-anchor="middle">67.5%</text>
+  <text class="value" x="690" y="510" text-anchor="middle">0.95%</text>
+  <line x1="600" y1="452" x2="600" y2="544" stroke="#E5E9F0"/>
+  <rect x="781" y="453" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="961" y="453" width="178" height="90" fill="#DDEBFB"/>
+  <text class="value" x="870" y="510" text-anchor="middle">69.8%</text>
+  <text class="value" x="1050" y="510" text-anchor="middle">1.03%</text>
+  <line x1="960" y1="452" x2="960" y2="544" stroke="#E5E9F0"/>
+  <rect x="1141" y="453" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="1321" y="453" width="178" height="90" fill="#E4ECF0"/>
+  <text class="value" x="1230" y="510" text-anchor="middle">60.5%</text>
+  <text class="value" x="1410" y="510" text-anchor="middle">1.13%</text>
+  <line x1="1320" y1="452" x2="1320" y2="544" stroke="#E5E9F0"/>
+  <line x1="100" y1="544" x2="1500" y2="544" stroke="#CBD3DF" stroke-width="3"/>
+  <rect x="101" y="545" width="318" height="91" fill="#FFFFFF"/>
+  <text class="row-main" x="130" y="583" text-anchor="start">Human ELI5</text>
+  <text class="row-sub" x="130" y="612" text-anchor="start">detector Key A</text>
+  <rect x="421" y="545" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="601" y="545" width="178" height="90" fill="#FEC9A1"/>
+  <text class="value" x="510" y="602" text-anchor="middle">74.7%</text>
+  <text class="value" x="690" y="602" text-anchor="middle">2.78%</text>
+  <line x1="600" y1="544" x2="600" y2="636" stroke="#E5E9F0"/>
+  <rect x="781" y="545" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="961" y="545" width="178" height="90" fill="#FEE9BE"/>
+  <text class="value" x="870" y="602" text-anchor="middle">74.8%</text>
+  <text class="value" x="1050" y="602" text-anchor="middle">1.82%</text>
+  <line x1="960" y1="544" x2="960" y2="636" stroke="#E5E9F0"/>
+  <rect x="1141" y="545" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="1321" y="545" width="178" height="90" fill="#FEDFB4"/>
+  <text class="value" x="1230" y="602" text-anchor="middle">68.8%</text>
+  <text class="value" x="1410" y="602" text-anchor="middle">2.12%</text>
+  <line x1="1320" y1="544" x2="1320" y2="636" stroke="#E5E9F0"/>
+  <line x1="100" y1="636" x2="1500" y2="636" stroke="#E5E9F0" stroke-width="1"/>
+  <rect x="101" y="637" width="318" height="91" fill="#FAFBFC"/>
+  <text class="row-main" x="130" y="675" text-anchor="start">Human ELI5</text>
+  <text class="row-sub" x="130" y="704" text-anchor="start">detector Key B</text>
+  <rect x="421" y="637" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="601" y="637" width="178" height="90" fill="#FEE8BD"/>
+  <text class="value" x="510" y="694" text-anchor="middle">70.5%</text>
+  <text class="value" x="690" y="694" text-anchor="middle">1.82%</text>
+  <line x1="600" y1="636" x2="600" y2="728" stroke="#E5E9F0"/>
+  <rect x="781" y="637" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="961" y="637" width="178" height="90" fill="#E0EDFE"/>
+  <text class="value" x="870" y="694" text-anchor="middle">67.5%</text>
+  <text class="value" x="1050" y="694" text-anchor="middle">0.77%</text>
+  <line x1="960" y1="636" x2="960" y2="728" stroke="#E5E9F0"/>
+  <rect x="1141" y="637" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="1321" y="637" width="178" height="90" fill="#E5ECEF"/>
+  <text class="value" x="1230" y="694" text-anchor="middle">60.6%</text>
+  <text class="value" x="1410" y="694" text-anchor="middle">1.14%</text>
+  <line x1="1320" y1="636" x2="1320" y2="728" stroke="#E5E9F0"/>
+  <line x1="100" y1="728" x2="1500" y2="728" stroke="#CBD3DF" stroke-width="3"/>
+  <rect x="101" y="729" width="318" height="91" fill="#FFFFFF"/>
+  <text class="row-main" x="130" y="767" text-anchor="start">Original WildChat</text>
+  <text class="row-sub" x="130" y="796" text-anchor="start">detector Key A</text>
+  <rect x="421" y="729" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="601" y="729" width="178" height="90" fill="#FEF3C7"/>
+  <text class="value" x="510" y="786" text-anchor="middle">68.0%</text>
+  <text class="value" x="690" y="786" text-anchor="middle">1.50%</text>
+  <line x1="600" y1="728" x2="600" y2="820" stroke="#E5E9F0"/>
+  <rect x="781" y="729" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="961" y="729" width="178" height="90" fill="#E1ECF5"/>
+  <text class="value" x="870" y="786" text-anchor="middle">71.0%</text>
+  <text class="value" x="1050" y="786" text-anchor="middle">1.08%</text>
+  <line x1="960" y1="728" x2="960" y2="820" stroke="#E5E9F0"/>
+  <rect x="1141" y="729" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="1321" y="729" width="178" height="90" fill="#E3ECF1"/>
+  <text class="value" x="1230" y="786" text-anchor="middle">61.9%</text>
+  <text class="value" x="1410" y="786" text-anchor="middle">1.12%</text>
+  <line x1="1320" y1="728" x2="1320" y2="820" stroke="#E5E9F0"/>
+  <line x1="100" y1="820" x2="1500" y2="820" stroke="#E5E9F0" stroke-width="1"/>
+  <rect x="101" y="821" width="318" height="91" fill="#FAFBFC"/>
+  <text class="row-main" x="130" y="859" text-anchor="start">Original WildChat</text>
+  <text class="row-sub" x="130" y="888" text-anchor="start">detector Key B</text>
+  <rect x="421" y="821" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="601" y="821" width="178" height="90" fill="#EEEFE0"/>
+  <text class="value" x="510" y="878" text-anchor="middle">69.3%</text>
+  <text class="value" x="690" y="878" text-anchor="middle">1.27%</text>
+  <line x1="600" y1="820" x2="600" y2="912" stroke="#E5E9F0"/>
+  <rect x="781" y="821" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="961" y="821" width="178" height="90" fill="#E6EDED"/>
+  <text class="value" x="870" y="878" text-anchor="middle">70.4%</text>
+  <text class="value" x="1050" y="878" text-anchor="middle">1.15%</text>
+  <line x1="960" y1="820" x2="960" y2="912" stroke="#E5E9F0"/>
+  <rect x="1141" y="821" width="178" height="90" fill="#F0FDF4"/>
+  <rect x="1321" y="821" width="178" height="90" fill="#E9EEE8"/>
+  <text class="value" x="1230" y="878" text-anchor="middle">61.2%</text>
+  <text class="value" x="1410" y="878" text-anchor="middle">1.20%</text>
+  <line x1="1320" y1="820" x2="1320" y2="912" stroke="#E5E9F0"/>
+  <text class="note" x="100" y="968" text-anchor="start">TPR uses the matching-key matched-prompt test set. Max FPR is the largest rate across the same six negative test corpora.</text>
+  <text class="note" x="100" y="1002" text-anchor="start">The Bayesian scorer is the Nature paper’s default learned detector; weighted mean is Google’s official training-free control.</text>
+  <text class="note" x="100" y="1036" text-anchor="start">The largest observed Bayesian drift (2.78%) is 1.82% with weighted mean, with no lower Key-A TPR in that row.</text>
+  <text class="legend" x="100" y="1092" text-anchor="start">Green cells: true-positive rate. Blue-to-orange cells: maximum false-positive rate (target = 1%).</text>
+</svg>

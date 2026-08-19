@@ -268,6 +268,14 @@ bundles for `Qwen/Qwen3-4B-Instruct-2507`. The generated response corpus is
 generation, vLLM integration, and evaluation code is in
 [`{code_repo}`](https://github.com/{code_repo}).
 
+The Nature paper proposes several g-value scoring functions and uses the
+Bayesian scorer for its default SynthID experiments. A post-release amendment
+compares these learned models with Google's official training-free weighted
+mean and the simple mean on the identical 200-token transfer grid. The reports
+and per-sample raw scores are under `analysis/`; methodology and interpretation
+are in
+[`DETECTOR_SCORE_FAMILY_AMENDMENT.md`](https://github.com/{code_repo}/blob/main/docs/DETECTOR_SCORE_FAMILY_AMENDMENT.md).
+
 ## Generation profile: `{profile}`
 
 {generation_lines}

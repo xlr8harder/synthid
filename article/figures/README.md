@@ -71,3 +71,45 @@ python scripts/render_cross_corpus_fpr_figure.py \
   --report exports/synthid-qwen3-4b-instruct-2507-detectors-release-v2/detector-grid-report.json \
   --output article/figures/05-cross-corpus-fpr.svg
 ```
+
+## 06 — Detector score families
+
+Source reports:
+
+- `exports/synthid-qwen3-4b-instruct-2507-detectors-release-v2/detector-grid-report.json`
+- `reference/results/detector-score-family-amendment-v1/training-free-report.json`
+- joined analysis: `reference/results/detector-score-family-amendment-v1/score-family-comparison-report.json`
+
+The figure compares the learned Bayesian detector used by the initial release
+with Google's official training-free weighted mean and the simple mean. TPR is
+measured on the matching-key matched-prompt test set. Maximum FPR is the largest
+rate across the same six held-out negative corpora used by Figure 05. All
+thresholds are separately calibrated to target 1% validation FPR.
+
+Regenerate with:
+
+```bash
+python scripts/render_detector_score_family_figure.py \
+  --report reference/results/detector-score-family-amendment-v1/score-family-comparison-report.json \
+  --output article/figures/06-detector-score-families.svg
+```
+
+## 07 — Positive predictive value illustration
+
+Source report:
+
+- `reference/results/detector-score-family-amendment-v1/score-family-comparison-report.json`
+
+This is an explicit base-rate illustration, not a deployment prevalence claim.
+It combines the ELI5-calibrated Key-A Bayesian detector's 73.58% matching-key
+TPR with its observed 2.78% FPR on unmatched unwatermarked Qwen at an assumed
+1% prevalence. The comparison row holds TPR fixed and asks what the positive
+predictive value would be if FPR remained at the nominal 1% target.
+
+Regenerate with:
+
+```bash
+python scripts/render_ppv_illustration.py \
+  --report reference/results/detector-score-family-amendment-v1/score-family-comparison-report.json \
+  --output article/figures/07-ppv-illustration.svg
+```

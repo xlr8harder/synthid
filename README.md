@@ -39,10 +39,19 @@ must not be reused for deployment.
 - Blind rephrasing with an unwatermarked 4B model reduced matching-key
   detection from roughly 70% to 4–5% among rewrites passing a 90–110% token-
   length gate. Semantic fidelity was not independently judged.
+- The released learned models use the Nature paper's default Bayesian scorer.
+  Google's official training-free weighted mean retained similar 200-token
+  TPR while reducing the largest observed cross-corpus FPR from 2.78% to
+  1.82%; calibration-bootstrap intervals overlap in that small-ELI5-validation
+  comparison.
 
 ![SynthID detection by evaluated length](article/figures/01-detection-by-length.png)
 
 ![SynthID cross-corpus false-positive rates](article/figures/05-cross-corpus-fpr.png)
+
+![SynthID detector score-family comparison](article/figures/06-detector-score-families.png)
+
+![SynthID positive predictive value illustration](article/figures/07-ppv-illustration.png)
 
 ![SynthID sampling factorial](article/figures/02-sampling-factorial.png)
 
@@ -54,7 +63,10 @@ The figures and their provenance notes are available in
 [`article/figures/`](article/figures/). Detector operating points and broader
 cross-domain results are documented in
 [`docs/DETECTOR_STUDY.md`](docs/DETECTOR_STUDY.md); final AIME parser results
-are in [`docs/AIME_RESULTS.md`](docs/AIME_RESULTS.md).
+are in [`docs/AIME_RESULTS.md`](docs/AIME_RESULTS.md). The post-publication
+weighted-mean control, calibration bootstrap, score-shift analysis, and
+base-rate illustration are in
+[`docs/DETECTOR_SCORE_FAMILY_AMENDMENT.md`](docs/DETECTOR_SCORE_FAMILY_AMENDMENT.md).
 
 ## vLLM processor
 
@@ -315,6 +327,14 @@ local specification is `artifacts/detector-grid/release-v1.json`.
 To keep the sweep cheap, the grid tokenizes each cohort once, truncates feature
 work at its longest declared prefix, computes SynthID g-values once per key,
 and reuses those features across every detector trained for that key.
+
+`scripts/run_training_free_detector_grid.py` applies Google's official
+weighted mean and the unweighted mean to that same frozen grid without fitting
+a classifier. It preserves per-sample raw scores and unmasked-position counts,
+reports score-distribution shifts, and includes both fixed-threshold Wilson
+intervals and a deterministic calibration-plus-test bootstrap.
+`scripts/analyze_detector_score_families.py` joins those outputs to the
+released Bayesian grid for a like-for-like comparison.
 
 `scripts/render_detector_summary_grid.py` builds a compact detector-centric
 view from an already-computed `report.json`, without repeating tokenization or
